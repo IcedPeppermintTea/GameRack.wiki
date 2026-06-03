@@ -25,3 +25,30 @@ A web application that allows users to log and manage videogames of their intere
 - [ ] Game Detail
 - [ ] My Insights
 - [ ] Account
+
+
+# Dev Details
+## UX Specifications
+### Main Colors
+* Page background: #0F1117
+* Card/surface background: #1A1D27
+* Raised elements (inputs, hover states): #252836
+* Accent (primary): #7C3AED (purple)
+* Accent light (text on dark, links): #A78BFA
+* Body text: rgba(255,255,255,0.85)
+* Muted text: rgba(255,255,255,0.4)
+* Captions/labels: rgba(255,255,255,0.25)
+* Borders: rgba(255,255,255,0.08)
+
+### Status Badge Colors
+Status badge colors (pill style, low-opacity background):
+* Wanted → amber #FCD34D on rgba(245,158,11,0.12)
+* Owned → blue #93C5FD on rgba(59,130,246,0.12)
+* Playing → green #34D399 on rgba(16,185,129,0.12)
+* Finished → purple #A78BFA on rgba(124,58,237,0.15)
+
+### Typography
+* Font: Inter or system-ui
+* Headings: font-weight: 500
+* Body: 400
+* Note: No bold heavier than 500
