@@ -15,3 +15,13 @@ A web application that allows users to log and manage videogames of their intere
 * Favorite & Least favorite genres
 * Favorite gaming decade (what decade does the user play most games from)
 7. User can search for games within their shelf
+
+
+# Screens
+- [ ] Login
+- [ ] Sign Up
+- [ ] Home/Dashboard
+- [ ] My Library
+- [ ] Game Detail
+- [ ] My Insights
+- [ ] Account
