@@ -7,7 +7,7 @@ A web application that allows users to log and manage videogames of their intere
 3. User can mark game as:
 * Wanted
 * Owned
-* Played
+* Playing
 * Finished
 4. User can give quick reviews (ex. five stars) 
 5. User can give detailed reviews / comments
